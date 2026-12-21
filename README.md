@@ -129,6 +129,7 @@ Built for educational purposes only.
 | axonaut             | axonaut.com                            | register          | ✘               |
 | babeshows           | babeshows.co.uk                        | register          | ✘               |
 | badeggsonline       | badeggsonline.com                      | register          | ✘               |
+| batabd              | batabd.com                             | password recovery | ✘               |
 | biosmods            | bios-mods.com                          | register          | ✘               |
 | biotechnologyforums | biotechnologyforums.com                | register          | ✘               |
 | bitmoji             | bitmoji.com                            | login             | ✘               |
@@ -212,6 +213,7 @@ Built for educational purposes only.
 | seoclerks           | seoclerks.com                          | register          | ✘               |
 | sevencups           | 7cups.com                              | register          | ✔               |
 | smule               | smule.com                              | register          | ✔               |
+| sindabad            | sindabad.com                           | register          | ✘               |
 | snapchat            | snapchat.com                           | login             | ✘               |
 | soundcloud          | soundcloud.com                         | register          | ✘               |
 | sporcle             | sporcle.com                            | register          | ✘               |
